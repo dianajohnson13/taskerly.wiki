@@ -12,10 +12,18 @@ Don't forget store your API Key in a secure location. Anyone with access to an e
 
 All API requests should be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure).
 
-## Create an API Token and Client Id
+## Generate an API Token and Client Id
 
 _Coming soon_
 
-## Create an API Token and Client Id
+## Generate an Access Token
+
+_Coming soon_
+
+## Refresh Tokens
+
+_Coming soon_
+
+## Revoke Tokens
 
 _Coming soon_
