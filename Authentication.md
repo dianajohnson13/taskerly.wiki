@@ -1,1 +1,21 @@
-sadf
+# Authentication
+Taskerly authenticates API requests using account-based API Keys and Client Ids. These credentials can be [generated](https://github.com/dianajohnson13/taskerly/wiki/Authentication/_edit#create-an-api-token-and-client-id) and managed from your account's user **Settings**.
+
+Using your API Key and Client Id, you can obtain a one-hour access token to access the API via bearer authorization.
+
+**Authentication Request:**
+```
+curl -X POST http://localhost:5000/api/auth/token?apiKey=<api_key>&clientId=<client_id>
+```
+
+Don't forget store your API Key in a secure location. Anyone with access to an existing Client Id and API Token pair, or to a valid access token, can access Taskerly’s API as you.
+
+All API requests should be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure).
+
+## Create an API Token and Client Id
+
+_Coming soon_
+
+## Create an API Token and Client Id
+
+_Coming soon_
