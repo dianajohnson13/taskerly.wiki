@@ -6,3 +6,5 @@ Welcome to the example-apis wiki!
 * [API Endpoint Reference](https://github.com/dianajohnson13/example-apis/wiki/API-Reference-Index#endpoints)
 * [Errors](https://github.com/dianajohnson13/example-apis/wiki/Errors)
 
+## Base Request URL
+`https://taskerly-server-9065de8e6824.herokuapp.com`
