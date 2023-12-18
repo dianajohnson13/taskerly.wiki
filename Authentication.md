@@ -13,7 +13,10 @@ All API requests should be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_S
 
 ## Generate an API Token and Client Id
 
-_Coming soon_
+1. Go to https://taskerly-client-39d59481d499.herokuapp.com/.
+2. Log in or create you account.
+3. Go to Settings.
+4. Under Developer Settings > API Key, select Generate.
 
 ## Generate an Access Token
 
