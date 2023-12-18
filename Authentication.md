@@ -4,7 +4,7 @@ Using your API Key and Client Id, you can obtain a one-hour access token to acce
 
 **Authentication Request:**
 ```
-curl -X POST http://localhost:5000/api/auth/token?apiKey=<api_key>&clientId=<client_id>
+curl -X POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token?apiKey=<api_key>&clientId=<client_id>
 ```
 
 Don't forget store your API Key in a secure location. Anyone with access to an existing Client Id and API Token pair, or to a valid access token, can access Taskerly’s API as you.
