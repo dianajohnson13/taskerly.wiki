@@ -46,19 +46,37 @@ curl -X POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token?a
 ```
 
 ## Refresh Authentication
-...
+Returns a object containing a new access token and refresh token. Access tokens are valid for 1 hour and can be refreshed for 24 hours.
 
 ### Example Request
+```
+curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
+```
 
 ### Response
+| Attribute| Description |
+| ------------- | ------------- |
+| accessToken | A 1 hour access token to be used with bearer authenticated in requests |
+| refreshToken | A 24 hour refresh token |
+
 
 ### Example Response
+```
+ {
+     "accessToken": "asuperlongsupersecurestring2",
+     "refreshToken": "anothersuperlongsupersecurestring2"
+ }
+```
 
 ## Revoke Authentication
-...
+Clears the current authentication tokens, effectively logging out the developer.
 
 ### Example Request
-
-### Response
+```
+curl -X DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
+```
 
 ### Example Response
+```
+{message:'Refresh token deleted.'}
+```
