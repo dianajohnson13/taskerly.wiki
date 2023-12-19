@@ -1,4 +1,4 @@
-Welcome to the example-apis wiki!
+Welcome to Taskerly's API wiki!
 
 ## Table of Contents
 * [Request URL](#base_request_url)
@@ -9,18 +9,18 @@ Welcome to the example-apis wiki!
 `https://taskerly-server-9065de8e6824.herokuapp.com`
 
 ## Authentication
-Taskerly authenticates API requests using account-based API Keys and Client Ids. These credentials can be [generated](https://github.com/dianajohnson13/taskerly/wiki/Authentication/_edit#create-an-api-token-and-client-id) and managed from your account's user **Settings**.
+Taskerly authenticates API requests using account-based `API Keys` and `Client Ids`. These credentials can be [generated](#generate-an-api-token-and-client-id) and managed from your account's user **Settings**.
 
-Using your API Key and Client Id, you can obtain a one-hour access token to access the API via bearer authorization.
+Using your `API Key` and `Client Id`, you can obtain a one-hour access token to access the API via bearer authorization.
 
-Don't forget store your API Key in a secure location. Anyone with access to an existing Client Id and API Token pair, or to a valid access token, can access Taskerly’s API as you.
+Don't forget store your `API Key` in a secure location. Anyone with access to an existing `Client Id` and `API Token` pair, or to a valid access token, can access Taskerly’s API as you.
 
 
 ### Generate an API Token and Client Id
 
 1. Go to https://taskerly-client-39d59481d499.herokuapp.com/.
 2. Log in or create you account.
-3. Go to Settings.
+3. Go to **Settings**.
 4. Under Developer **Developer Settings > API Key**, select the **Generate** button.
 
    This opens a modal containing your new `API Key` and associated `Client Id`. 
@@ -46,7 +46,7 @@ curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_
 
 ### Revoke Tokens
 
-To revoke an active access token / refresh token pair, run:
+To revoke an active access/refresh token pair, run:
 
 ```
 curl -X DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token 
