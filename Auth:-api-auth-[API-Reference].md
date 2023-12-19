@@ -1,0 +1,64 @@
+This page provides reference material for Taskerly's API authentication endpoints. These endpoints are referenced in our [Authentication guide](*-Taskerly-API-*#authentication).
+
+## Endpoints 
+
+| Method | Endpoint  | Description |
+| ------------- | ------------- |-------------|
+| POST | `/api/auth/token`| Authenticates an existing developer |
+| GET | `/api/auth/refresh_token` | Refreshes authentication    |
+| DELETE | `/api/auth/refresh_token` | Logs a user out by deleting their refresh token    |
+
+
+## Generate an Access Token
+Returns a object containing an access token and refresh token. Access tokens are valid for 1 hour and can be refreshed for 24 hours.
+
+### Request URL
+``` 
+POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token 
+```
+
+### Query Parameters
+| Parameter | Description | Required? | Notes |
+| ------------- | ------------- |-------------|-------------|
+| apiKey | The API key associated with your account | Required | To create an API key, open your account Settings > Developer Settings > API Key |
+| clientId | The Client Id associated with your API Key and account | Required | Automatically created upon API Key generation. Remains visible under **Settings > Developer Settings > API Key**  |
+
+### Example Request
+```
+curl -X POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token?apiKey=<api_key>&clientId=<client_id>
+```
+
+### Response
+
+| Attribute| Description |
+| ------------- | ------------- |
+| accessToken | A 1 hour access token to be used with bearer authenticated in requests |
+| refreshToken | A 24 hour refresh token |
+
+
+### Example Response
+
+```
+ {
+     "accessToken": "asuperlongsupersecurestring",
+     "refreshToken": "anothersuperlongsupersecurestring"
+ }
+```
+
+## Refresh Authentication
+...
+
+### Example Request
+
+### Response
+
+### Example Response
+
+## Revoke Authentication
+...
+
+### Example Request
+
+### Response
+
+### Example Response
