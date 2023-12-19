@@ -1,4 +1,4 @@
-This page provides reference material for Taskerly's API authentication endpoints. These endpoints are referenced in our [Authentication guide](*-Taskerly-API-*#authentication).
+This page provides reference material for Taskerly's API authentication endpoints. These endpoints are referenced in our [Authentication guide](*Get-started-with-Taskerly's-API-*#authentication).
 
 ## Endpoints 
 
