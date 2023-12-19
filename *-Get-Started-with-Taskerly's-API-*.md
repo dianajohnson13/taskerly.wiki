@@ -36,6 +36,7 @@ To generate a 1 hour access token, run the following `POST` request to `/api/aut
 ```
 curl -X POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token?apiKey=<api_key>&clientId=<client_id>
 ```
+For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](#Authentication-Endpoints-%5BAPI-Reference%5D)
 
 ### Refresh Tokens
 All access tokens can be refreshed for up to 24 hours. A refresh token is provided along side the access token in a successful authenticating request (`POST /api/auth/token`). However, it does not need to be sent explicitly in proceeding refresh requests (`GET api/auth/refresh_token`) as it is automatically stored in a cookie.
@@ -44,6 +45,8 @@ All access tokens can be refreshed for up to 24 hours. A refresh token is provid
 curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
 ```
 
+For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](#Authentication-Endpoints-=[API-Reference])
+
 ### Revoke Tokens
 
 To revoke an active access/refresh token pair, run:
@@ -51,6 +54,7 @@ To revoke an active access/refresh token pair, run:
 ```
 curl -X DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token 
 ```
+For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](#Authentication-Endpoints-=[API-Reference])
 
 ## Endpoints
 
