@@ -45,7 +45,7 @@ All access tokens can be refreshed for up to 24 hours. A refresh token is provid
 curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
 ```
 
-For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](#Authentication-Endpoints-=[API-Reference])
+For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](Auth Endpoints)
 
 ### Revoke Tokens
 
@@ -54,7 +54,7 @@ To revoke an active access/refresh token pair, run:
 ```
 curl -X DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token 
 ```
-For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](#Authentication-Endpoints-=[API-Reference])
+For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](Auth Endpoints)
 
 ## Endpoints
 
