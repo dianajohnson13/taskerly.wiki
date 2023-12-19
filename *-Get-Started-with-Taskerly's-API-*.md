@@ -1,4 +1,4 @@
-Welcome to Taskerly's API wiki!
+Welcome to Taskerly's API documentation!
 
 ## Table of Contents
 * [Request URL](#base_request_url)
