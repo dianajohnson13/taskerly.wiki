@@ -18,10 +18,10 @@ POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token
 ```
 
 ### Query Parameters
-| Parameter | Description | Required? | Notes |
-| ------------- | ------------- |-------------|-------------|
-| apiKey | The API key associated with your account | Required | To create an API key, open your account Settings > Developer Settings > API Key |
-| clientId | The Client Id associated with your API Key and account | Required | Automatically created upon API Key generation. Remains visible under **Settings > Developer Settings > API Key**  |
+| Parameter | Description | Type | Required? | Notes |
+| ------------- | ------------- |-------------|-------------| -------------|
+| apiKey | The API key associated with your account | String | Required | To create an API key, open your account Settings > Developer Settings > API Key |
+| clientId | The Client Id associated with your API Key and account | String | Required | Automatically created upon API Key generation. Remains visible under **Settings > Developer Settings > API Key**  |
 
 ### Example Request
 ```
@@ -29,11 +29,12 @@ curl -X POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token?a
 ```
 
 ### Response
+Returns an object containing a new access token and refresh token. Access tokens are valid for 1 hour and can be refreshed for 24 hours.
 
-| Attribute| Description |
-| ------------- | ------------- |
-| accessToken | A 1 hour access token to be used with bearer authenticated in requests |
-| refreshToken | A 24 hour refresh token |
+| Attribute| Description | Type |
+| ------------- | ------------- |-----------| 
+| accessToken | A 1 hour access token to be used with bearer authenticated in requests | String |
+| refreshToken | A 24 hour refresh token | String |
 
 
 ### Example Response
@@ -46,7 +47,7 @@ curl -X POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token?a
 ```
 
 ## Refresh Authentication
-Returns a object containing a new access token and refresh token. Access tokens are valid for 1 hour and can be refreshed for 24 hours.
+Returns an object containing a new access token and refresh token. Access tokens are valid for 1 hour and can be refreshed for 24 hours.
 
 ### Example Request
 ```
@@ -54,10 +55,10 @@ curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_
 ```
 
 ### Response
-| Attribute| Description |
-| ------------- | ------------- |
-| accessToken | A 1 hour access token to be used with bearer authenticated in requests |
-| refreshToken | A 24 hour refresh token |
+| Attribute| Description | Type |
+| ------------- | ------------- | ------------- |
+| accessToken | A 1 hour access token to be used with bearer authenticated in requests | String |
+| refreshToken | A 24 hour refresh token | String |
 
 
 ### Example Response
