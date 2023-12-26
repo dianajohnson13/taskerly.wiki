@@ -120,6 +120,11 @@ DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id
 | ------------- | ------------- |-------------|-------------|
 | Authorization | Required | `Bearer {access_token}` | |
 
+### Resource Parameters
+| Parameter | Description | Type | Required? |
+|-----------|-------------|------|-----------|
+|id| The task's id (taskId on a [task object](#the-task-object)) | String | Required |
+
 ### Example Request
 ```
 curl DELETE -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/e4879baa-413f-43d9-8bed-91811049c8d7
