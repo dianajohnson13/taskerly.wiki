@@ -11,6 +11,10 @@
 ## The Task Object
 | Attribute | Description | Type | Notes |
 | ------------- | ------------- |-------------|-------------|
+| taskId | The task's unique identifier | String | |
+| title  | The name/title of the task | String | |
+| description | A description for the task | String|undefined | |
+| completed | Indicates whether the task has been marked complete | Boolean|undefined | | 
 
 
 ## Create a Task
@@ -23,6 +27,7 @@ POST https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
 
 ### Body Parameters
 | Parameter | Description | Type | Required? | Notes |
+| ------------- | ------------- |-------------|-------------| -------------|
 | ------------- | ------------- |-------------|-------------| -------------|
 
 
