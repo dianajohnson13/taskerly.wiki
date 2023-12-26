@@ -1,4 +1,4 @@
-...
+The Tasks API endpoints allow you create, get, and delete your own tasks.
 
 ## Endpoints 
 
@@ -13,8 +13,12 @@
 | ------------- | ------------- |-------------|-------------|
 | taskId | The task's unique identifier | String | |
 | title  | The task's title | String | |
-| description | A description of the task | String / undefined | |
-| completed | Indicates whether the task has been marked complete | Boolean / undefined | | 
+| description | A description of the task | String | |
+| completed | Indicates whether the task has been marked complete | Boolean / null| | 
+| createdBy | The unique identifier associated with the user that created the task | String | |
+| createdAt | Marks the date and time at which the task was created | String | Timestamps are in UTC |
+| updatedAt | Marks the date and time at which the task was last updated| String | Timestamps are in UTC |
+| completedAt | Marks the date and time at which the task was marked as complete | String / null | Timestamps are in UTC |
 
 
 ## Create a Task
@@ -56,6 +60,11 @@ Returns a new [task object](#the-task-object).
 {
   "taskId": "ba20bd62-5391-4a75-8a1d-78544ec9e998",
   "title": "Allow users to change their password",
-  "description": "Option should always be available from their account page."
+  "description": "Option should always be available from their account page.",
+  "completed": null,
+  "createdBy": "51beab82-37ed-4bd3-c99b-9bc3487e07t3",
+  "createdAt": "2023-12-26T22:54:01.804Z",
+  "updatedAt": "2023-12-26T22:54:01.804Z",
+  "completedAt": null
 }
 ```
