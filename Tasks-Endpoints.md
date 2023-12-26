@@ -27,7 +27,8 @@ POST https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
 ### Headers
 | Header Name | Required | Value | Notes |
 | ------------- | ------------- |-------------|-------------|
-| Authorization | Required | Bearer {access_token} | |
+| Authorization | Required | `Bearer {access_token}` | |
+| Content-Type  | Required | 'application/json' | |
 
 ### Body Parameters
 | Parameter | Description | Type | Required? | Notes |
