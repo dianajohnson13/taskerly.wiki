@@ -68,3 +68,69 @@ Returns a new [task object](#the-task-object).
   "completedAt": null
 }
 ```
+
+## Get Tasks
+Returns an array of [task objects](#the-task-object) associated with the authenticated user
+
+### Request URL
+``` 
+GET https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks 
+```
+### Headers
+| Header Name | Required | Value | Notes |
+| ------------- | ------------- |-------------|-------------|
+| Authorization | Required | `Bearer {access_token}` | |
+
+### Example Request
+```
+curl GET -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
+-H Authorization: `Bearer {access_token}`
+```
+
+### Response
+Returns an array of [task objects](#the-task-object) associated with the authenticated user
+
+### Example Response
+```
+[
+  {
+     "taskId": "ba20bd62-5391-4a75-8a1d-78544ec9e998",
+     "title": "Allow users to change their password",
+     "description": "Option should always be available from their account page.",
+     "completed": null,
+     "createdBy": "51beab82-37ed-4bd3-c99b-9bc3487e07t3",
+     "createdAt": "2023-12-26T22:54:01.804Z",
+     "updatedAt": "2023-12-26T22:54:01.804Z",
+     "completedAt": null
+  },
+  {...},
+  {...}
+]
+```
+
+## Delete a Task
+Deletes the specified task
+
+### Request URL
+``` 
+DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id 
+```
+### Headers
+| Header Name | Required | Value | Notes |
+| ------------- | ------------- |-------------|-------------|
+| Authorization | Required | `Bearer {access_token}` | |
+
+### Example Request
+```
+curl DELETE -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/e4879baa-413f-43d9-8bed-91811049c8d7
+-H Authorization: `Bearer {access_token}`
+```
+
+### Response
+Returns an object that contains a message confirming deletion
+
+### Example Response
+```
+{ message: "Task deleted" }
+```
+
