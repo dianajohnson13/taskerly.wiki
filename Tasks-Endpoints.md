@@ -69,7 +69,7 @@ Returns a new [task object](#the-task-object).
 }
 ```
 
-## Get Tasks
+## Get All Tasks
 Returns an array of [task objects](#the-task-object) associated with the authenticated user
 
 ### Request URL
