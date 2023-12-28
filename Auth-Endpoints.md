@@ -49,9 +49,15 @@ Returns an object containing a new access token and refresh token. Access tokens
 ## Refresh Authentication
 Returns an object containing a new access token and refresh token. Access tokens are valid for 1 hour and can be refreshed for 24 hours.
 
+### Headers
+| Header Name | Value | Required? | Notes |
+|-------------|-------|-----------|-------|
+| Cookie | refresh_token=<refresh_token> | Required | You may not need to pass the refresh token cookie explicitly. Taskerly's server sets the `refresh_token` cookie as a response `Set-Cookie HTTP-header`. Because of this, many browsers automatically add it to most requests made to the same domain. |
+
 ### Example Request
 ```
 curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
+-H 'Cookie: refresh_token=<refresh_token>'
 ```
 
 ### Response
