@@ -43,8 +43,8 @@ POST https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
 
 ### Example Request
 ```
-curl POST -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
--H Authorization: `Bearer {access_token}`
+curl POST -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks \
+-H Authorization: `Bearer {access_token}` \
 --data `{
     "title": "Allow users to change their password",
     "description": "Option should always be available from their account page."
@@ -83,7 +83,7 @@ GET https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
 
 ### Example Request
 ```
-curl GET -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
+curl GET -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks \
 -H Authorization: `Bearer {access_token}`
 ```
 
@@ -127,7 +127,7 @@ DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id
 
 ### Example Request
 ```
-curl DELETE -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/e4879baa-413f-43d9-8bed-91811049c8d7
+curl DELETE -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/e4879baa-413f-43d9-8bed-91811049c8d7 \
 -H Authorization: `Bearer {access_token}`
 ```
 
