@@ -39,10 +39,15 @@ curl -X POST https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/token?a
 For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](auth-endpoints)
 
 ### Refresh Tokens
-All access tokens can be refreshed for up to 24 hours. A refresh token is provided along side the access token in a successful authenticating request (`POST /api/auth/token`). However, it does not need to be sent explicitly in proceeding refresh requests (`GET api/auth/refresh_token`) as it is automatically stored in a cookie.
+All access tokens can be refreshed for up to 24 hours. A refresh token is provided along side the access token in a successful authenticating request (`POST /api/auth/token`).
+
+This refresh token should then be returned as a `Cookie` header in any proceeding refresh requests (`GET api/auth/refresh_token`).
+
+**Note**: You may not need to pass the refresh token cookie explicitly. Taskerly's server sets the `refresh_token` cookie as a response `Set-Cookie HTTP-header`. Because of this, many browsers automatically add it to most requests made to the same domain.
 
 ```
 curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
+-H 'Cookie: refresh_token=<refresh_token>'
 ```
 
 For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](auth-endpoints)
@@ -52,7 +57,8 @@ For a more detailed reference of this endpoint, visit [Authentication Endpoint R
 To revoke an active access/refresh token pair, run:
 
 ```
-curl -X DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token 
+curl -X DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
+-H
 ```
 For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](auth-endpoints)
 
