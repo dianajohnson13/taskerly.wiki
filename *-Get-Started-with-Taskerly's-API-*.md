@@ -66,6 +66,9 @@ For a more detailed reference of this endpoint, visit [Authentication Endpoint R
 
 | Method | Endpoint  | Description |
 | ------------- | ------------- |-------------|
+| POST | `/api/tasks`| Creates and returns a new task |
+| GET | `/api/tasks` | Returns the authenticated user's tasks  |
+| DELETE | `/api/tasks/:id` | Deletes the specified task    |
 | POST | `/api/auth/token`| Authenticates an existing developer |
 | GET | `/api/auth/refresh_token` | Refreshes authentication    |
 | DELETE | `/api/auth/refresh_token` | Logs a user out by deleting their refresh token    |
