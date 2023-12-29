@@ -58,7 +58,6 @@ To revoke an active access/refresh token pair, run:
 
 ```
 curl -X DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
--H
 ```
 For a more detailed reference of this endpoint, visit [Authentication Endpoint Reference](auth-endpoints)
 
