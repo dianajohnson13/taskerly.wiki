@@ -1,5 +1,7 @@
 Welcome to Taskerly's API documentation!
 
+To get started, create your account at https://taskerly-client-39d59481d499.herokuapp.com/. Then hop down to the section on [Authentication](#authentication).
+
 ## Table of Contents
 * [Request URL](#base_request_url)
 * [Authentication](#authentication)
@@ -18,10 +20,9 @@ Don't forget store your `API Key` in a secure location. Anyone with access to an
 
 ### Generate an API Token and Client Id
 
-1. Go to https://taskerly-client-39d59481d499.herokuapp.com/.
-2. Log in or create you account.
-3. Go to **Settings**.
-4. Under Developer **Developer Settings > API Key**, select the **Generate** button.
+1. Log in or create you account at https://taskerly-client-39d59481d499.herokuapp.com/.
+2. Go to **Settings**.
+3. Under Developer **Developer Settings > API Key**, select the **Generate** button.
 ![generate_api_button](https://github.com/dianajohnson13/taskerly/assets/16052907/2514a1f7-a2e0-45a0-be4c-db33d755bb6f)
 
    This opens a modal containing your new `API Key` and associated `Client Id`.
@@ -32,7 +33,7 @@ Don't forget store your `API Key` in a secure location. Anyone with access to an
    >  * The `API Key` will not be visible again.
    >  * The associated `Client Id` will be visible on your Settings page under **Developer Settings > API Key**. 
 
-6. Close the modal.
+5. Close the modal.
 
     > **Note:** Both values can be discarded and re-generated in the same location.
 
