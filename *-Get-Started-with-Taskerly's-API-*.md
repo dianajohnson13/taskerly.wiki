@@ -1,6 +1,6 @@
 Welcome to Taskerly's API documentation!
 
-To get started, create your account at https://taskerly-client-39d59481d499.herokuapp.com/. Then hop down to the section on [Authentication](#authentication).
+If you haven't already, please [create your account](https://taskerly-client-39d59481d499.herokuapp.com/). Then head down to the section titled [Authentication](#authentication) to learn about creating and using Taskerly developer credentials.
 
 ## Table of Contents
 * [Request URL](#base_request_url)
