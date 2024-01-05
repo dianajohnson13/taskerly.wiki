@@ -22,12 +22,19 @@ Don't forget store your `API Key` in a secure location. Anyone with access to an
 2. Log in or create you account.
 3. Go to **Settings**.
 4. Under Developer **Developer Settings > API Key**, select the **Generate** button.
+![generate_api_button](https://github.com/dianajohnson13/taskerly/assets/16052907/2514a1f7-a2e0-45a0-be4c-db33d755bb6f)
 
-   This opens a modal containing your new `API Key` and associated `Client Id`. 
+   This opens a modal containing your new `API Key` and associated `Client Id`.
 
-5. Copy your `API Key` and store it in a secure location, as it will not be visible again. 
+5. Copy your `API Key` and `Client Id`, and store them in a secure location. 
 
-   The associated `Client Id` will remain visible on your Settings page under **Developer Settings > API Key**. Both values can be discarded and re-generated.
+   > **Important:** 
+   >  * The `API Key` will not be visible again.
+   >  * The associated `Client Id` will be visible on your Settings page under **Developer Settings > API Key**. 
+
+6. Close the modal.
+
+    > **Note:** Both values can be discarded and re-generated in the same location.
 
 ### Generate an Access Token
 
@@ -43,7 +50,7 @@ All access tokens can be refreshed for up to 24 hours. A refresh token is provid
 
 This refresh token should then be returned as a `Cookie` header in any proceeding refresh requests (`GET api/auth/refresh_token`).
 
-**Note**: You may not need to pass the refresh token cookie explicitly. Taskerly's server sets the `refresh_token` cookie as a response `Set-Cookie HTTP-header`. Because of this, many browsers automatically add it to most requests made to the same domain.
+> **Note**: You may not need to pass the refresh token cookie explicitly. Taskerly's server sets the `refresh_token` cookie as a response `Set-Cookie HTTP-header`. Because of this, many browsers automatically add it to most requests made to the same domain.
 
 ```
 curl -X GET https://taskerly-server-9065de8e6824.herokuapp.com/api/auth/refresh_token
