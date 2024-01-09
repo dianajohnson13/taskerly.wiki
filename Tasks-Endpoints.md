@@ -17,9 +17,9 @@ The Tasks API endpoints allow you create, get, and delete your own tasks.
 | description | A description of the task | String | |
 | completed | Indicates whether the task has been marked complete | Boolean / null| | 
 | createdBy | The unique identifier associated with the user that created the task | String | |
-| createdAt | Marks the date and time at which the task was created | String | Timestamps are in UTC |
-| updatedAt | Marks the date and time at which the task was last updated| String | Timestamps are in UTC |
-| completedAt | Marks the date and time at which the task was marked as complete | String / null | Timestamps are in UTC |
+| createdAt | Marks the date and time at which the task was created | String | Timestamps use ISO format |
+| updatedAt | Marks the date and time at which the task was last updated| String | Timestamps use ISO format|
+| completedAt | Marks the date and time at which the task was marked as complete | String / null | Timestamps use ISO format |
 
 
 ## Create a Task
