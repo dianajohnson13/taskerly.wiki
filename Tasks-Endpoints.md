@@ -7,6 +7,7 @@ The Tasks API endpoints allow you create, get, and delete your own tasks.
 | POST | `/api/tasks`| Creates and returns a new task |
 | GET | `/api/tasks` | Returns the authenticated user's tasks  |
 | GET | `/api/tasks/:id` | Returns the specified task |
+| PUT | `/api/tasks/:id` | Updates the task with the data provided |
 | DELETE | `/api/tasks/:id` | Deletes the specified task    |
 
 ## The Task Object
@@ -46,6 +47,7 @@ POST https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks
 ```
 curl POST -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks \
 -H Authorization: `Bearer {access_token}` \
+-H Content-Type 'application/json` \
 --data `{
     "title": "Allow users to change their password",
     "description": "Option should always be available from their account page."
@@ -114,8 +116,7 @@ Returns an object representing the specified task
 
 ### Request URL
 ``` 
-GET https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id \
--H Authorization: `Bearer {access_token}`
+GET https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id
 ```
 ### Headers
 | Header Name | Required | Value | Notes |
@@ -149,6 +150,59 @@ Returns a [task object](#the-task-object)
      "completedAt": null
   }
 ```
+## Update a Task
+Updates the specified task with the data provided
+
+### Request URL
+```
+PUT https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id \
+```
+
+### Headers
+| Header Name | Required | Value | Notes |
+| ------------- | ------------- |-------------|-------------|
+| Authorization | Required | `Bearer {access_token}` | |
+| Content-Type  | Required | 'application/json' | |
+
+### Resource Parameters
+| Parameter | Description | Type | Required? |
+|-----------|-------------|------|-----------|
+|id| The task's id (taskId on a [task object](#the-task-object)) | String | Required |
+
+### Body Parameters
+| Parameter | Description | Type | Required? | Notes |
+| ------------- | ------------- |-------------|-------------| -------------|
+| title | A title for the task | String | Optional | |
+| description | A description for the task | String | Optional | |
+| completed | A flag identifying that the task has been marked complete | Boolean | Optional | A completedAt timestamp will automatically be captured |
+
+## Example Request
+```
+curl PUT -X https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/e4879baa-413f-43d9-8bed-91811049c8d7 \
+-H Authorization: `Bearer {access_token}` 
+-H Content-Type 'application/json` \
+--data `{
+    "title": "ONLY allow admins to change their password",
+    "completed: true
+}`
+```
+
+### Response
+Returns the updated [task object](#the-task-object)
+
+### Example Response
+```
+  {
+     "taskId": "ba20bd62-5391-4a75-8a1d-78544ec9e998",
+     "title": "ONLY allow admins to change their password",
+     "description": "Option should always be available from their account page.",
+     "completed": true,
+     "createdBy": "51beab82-37ed-4bd3-c99b-9bc3487e07t3",
+     "createdAt": "2023-12-26T22:54:01.804Z",
+     "updatedAt": "2024-01-12T22:30:43.069Z",
+     "completedAt": "2024-01-12T22:30:43.069Z"
+  }
+```
 
 ## Delete a Task
 Deletes the specified task
@@ -156,7 +210,6 @@ Deletes the specified task
 ### Request URL
 ``` 
 DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id \
--H Authorization: `Bearer {access_token}` 
 ```
 ### Headers
 | Header Name | Required | Value | Notes |
