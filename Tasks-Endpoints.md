@@ -26,7 +26,7 @@ The Tasks API endpoints allow you create, get, and delete your own tasks.
 ## Create a Task
 Creates a task and returns a new task object
 
-### Request URL
+### Request Method and URL
 ``` 
 POST https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks 
 ```
@@ -75,7 +75,7 @@ Returns a new [task object](#the-task-object).
 ## Get All Tasks
 Returns an array of [task objects](#the-task-object) associated with the authenticated user
 
-### Request URL
+### Request Method and URL
 ``` 
 GET https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks 
 ```
@@ -114,7 +114,7 @@ Returns an array of [task objects](#the-task-object) associated with the authent
 ## Get a Task
 Returns an object representing the specified task
 
-### Request URL
+### Request Method and URL
 ``` 
 GET https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id
 ```
@@ -153,7 +153,7 @@ Returns a [task object](#the-task-object)
 ## Update a Task
 Updates the specified task with the data provided
 
-### Request URL
+### Request Method and URL
 ```
 PUT https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id \
 ```
@@ -207,7 +207,7 @@ Returns the updated [task object](#the-task-object)
 ## Delete a Task
 Deletes the specified task
 
-### Request URL
+### Request Method and URL
 ``` 
 DELETE https://taskerly-server-9065de8e6824.herokuapp.com/api/tasks/:id \
 ```
